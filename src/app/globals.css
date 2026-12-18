@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Dark, nearly monochrome. One background, one light ink, two greys. */
+:root {
+  --paper: #0c0c0b;
+  --ink: #ecebe6;
+  --muted: #8d8c86;
+  --line: #2b2b28;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --font-display: var(--font-manrope), system-ui, sans-serif;
+  --font-mono: var(--font-plex), ui-monospace, monospace;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+::selection {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Visible keyboard focus everywhere. */
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
